@@ -1,0 +1,6 @@
+cVSNtaemw,tsyrjghzfgccbdmhtyyecho "Sample content" > sample.txt
+git config user.name "Akash99950"
+git config user.email "akashbangera48@gmail.com"
+git add sample.txt
+git commit -m "Add sample.txt file"
+git push -u origin feature-branch
